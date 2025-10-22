@@ -1,0 +1,29 @@
+h1 {
+    text-align: center;
+    color: #1500fa;
+}
+
+h2 {
+    color: #373285;
+}
+
+h3 {
+    color: #4c59b6;
+}
+
+#section-1 p {
+    text-align: justify;
+    color: #f58a1e;
+    line-height: 1.6;
+}
+
+#section-2 p {
+    text-align: justify;
+    color: #fc2d2d;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    color: #7c7c7c;
+}

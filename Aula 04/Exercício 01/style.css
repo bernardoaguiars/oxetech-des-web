@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f8fb;
+}
+
+header {
+  text-align: center;
+  padding: 30px;
+  color: white;
+  background-image: linear-gradient(#1e3c72, #2a5298, #6db3f2);
+}
+/* primeira seção */
+main section:nth-child(1) {
+  background-color: #e6f0fa;
+  max-width: 800px;
+  margin: 0 auto;
+}
+/* segunda seção */
+main section:nth-child(3) {
+  background-color: #d0e4f7;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+section {
+  height: 500px;
+  text-align: center;
+  padding: 200px 60px 0;
+}
+
+h2 {
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.center-section {
+  max-width: 800px;
+  width: 80%;
+  margin: 0 auto;
+  box-shadow: 0px 0px 5px rgba(255, 255, 255, 0.3);
+}
+
+.section-full-parallax {
+  background-image: url("./images/tech-bg-1.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment:fixed;
+}
+
+.section-full-parallax h2 {
+  color: white;
+}
+
+#paragrafo-parallax {
+  color: white;
+}
+
+.section-full {
+  background-color: #6db3f2;
+} 
+
+.section-4 {
+  background-image: url("./images/tech-bg-2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+#h2-edition {
+  color: white;
+}
+
+#p-edition {
+  color: white;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  color: rgb(0, 0, 0);
+  background-color: #1a5798;
+}
